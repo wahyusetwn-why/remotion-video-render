@@ -1,1 +1,44 @@
-[{"color":"#101820","text":"Rian siaran sendirian, jam dua lewat tiga belas malam.","title":"Siaran 02:13"},{"color":"#1b263b","text":"Satu penelepon meminta lagu yang tidak ada di playlist.","title":"Telepon Masuk"},{"color":"#0d1b2a","text":"Suaranya pelan. Terlalu pelan, seperti dari ruangan sebelah.","title":"Suara Itu"},{"color":"#2b2d42","text":"Lagu itu terakhir diputar tiga puluh tahun lalu.","title":"Lagu Terakhir"},{"color":"#3d0c02","text":"Di layar studio tertulis: jangan jawab telepon berikutnya.","title":"Jangan Dijawab"},{"color":"#101820","text":"Telepon berdering lagi. Jam menunjukkan 02:13. Selalu 02:13.","title":"02:13 Lagi"}]
+[
+  {
+    "color": "#101820",
+    "text": "Rian siaran sendirian, jam dua lewat tiga belas malam.",
+    "title": "Siaran 02:13",
+    "image": "scene1.jpg",
+    "audio": "narasi1.mp3"
+  },
+  {
+    "color": "#1b263b",
+    "text": "Satu penelepon meminta lagu yang tidak ada di playlist.",
+    "title": "Telepon Masuk",
+    "image": "scene2.jpg",
+    "audio": "narasi2.mp3"
+  },
+  {
+    "color": "#0d1b2a",
+    "text": "Suaranya pelan. Terlalu pelan, seperti dari ruangan sebelah.",
+    "title": "Suara Itu",
+    "image": "scene1.jpg",
+    "audio": "narasi3.mp3"
+  },
+  {
+    "color": "#2b2d42",
+    "text": "Lagu itu terakhir diputar tiga puluh tahun lalu.",
+    "title": "Lagu Terakhir",
+    "image": "scene2.jpg",
+    "audio": "narasi4.mp3"
+  },
+  {
+    "color": "#3d0c02",
+    "text": "Di layar studio tertulis: jangan jawab telepon berikutnya.",
+    "title": "Jangan Dijawab",
+    "image": "scene3.jpg",
+    "audio": "narasi5.mp3"
+  },
+  {
+    "color": "#101820",
+    "text": "Telepon berdering lagi. Jam menunjukkan 02:13. Selalu 02:13.",
+    "title": "02:13 Lagi",
+    "image": "scene2.jpg",
+    "audio": "narasi6.mp3"
+  }
+]
